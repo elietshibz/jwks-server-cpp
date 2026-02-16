@@ -1,0 +1,18 @@
+# Build output
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Coverage artifacts
+*.profraw
+*.profdata
+default.profraw
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/

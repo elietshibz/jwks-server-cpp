@@ -1,4 +1,0 @@
-/Users/elietshibumba/jwks-server-cpp/build/CMakeFiles/jwks_server.dir
-/Users/elietshibumba/jwks-server-cpp/build/CMakeFiles/jwks_tests.dir
-/Users/elietshibumba/jwks-server-cpp/build/CMakeFiles/edit_cache.dir
-/Users/elietshibumba/jwks-server-cpp/build/CMakeFiles/rebuild_cache.dir
